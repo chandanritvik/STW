@@ -281,3 +281,8 @@ A talk deck on Python, natural language processing and text analytics — why Py
 
 - Simple linear algebra (vectors, matrices)
 - Basic probability theory
+
+## License
+
+This deck and its Markdown rendering are licensed under
+[CC BY 4.0](LICENSE). Original `.pptx` (c) 2019 Chandan Ritvik.
